@@ -2,7 +2,7 @@ const TelegramBot = require("node-telegram-bot-api");
 const axios = require("axios");
 
 // ================== KONFIGURASI ==================
-const TELEGRAM_BOT_TOKEN = "8013256747:AAF-spzLpUNdl6lKlNi9AKg7k2OxZYw6Z-k";
+const TELEGRAM_BOT_TOKEN = "8013256747:AAF-spzLpUNdl6lKlNi9AKg7k2Oukkuku";
 const UNSPLASH_ACCESS_KEY = "JueARRZO7f389h5nmt-wLqKvDAVjteUIVoUWqrCPObA";
 
 // USERNAME GRUP (WAJIB JOIN)
